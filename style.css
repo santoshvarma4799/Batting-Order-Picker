@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  touch-action: manipulation; /* Better mobile touch response */
+}
+
+body {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f0f4f8;
+  color: #2c3e50;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 1.2rem 1rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  color: #27ae60;
+}
+
+p {
+  color: #7f8c8d;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.btn-large {
+  display: block;
+  width: 90%;
+  max-width: 300px;
+  margin: 0.8rem auto;
+  padding: 16px 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#addPlayer {
+  background-color: #27ae60;
+  color: white;
+}
+
+#generate {
+  background-color: #3498db;
+  color: white;
+}
+
+.btn-large:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 3px rgba(0,0,0,0.1);
+}
+
+.status {
+  margin: 1.5rem 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.order {
+  margin-top: 1.8rem;
+  padding: 1.2rem 1rem;
+  background: #ffffff;
+  border: 2px solid #3498db;
+  border-radius: 12px;
+  max-width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1rem;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.4s ease;
+}
+
+.order.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.order h2 {
+  margin-top: 0;
+  color: #2c3e50;
+  font-size: 1.3rem;
+}
+
+.order ol {
+  text-align: left;
+  padding-left: 1.8rem;
+  margin: 1rem 0;
+}
+
+.order li {
+  margin: 0.6rem 0;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .container {
+    padding: 1rem;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  .btn-large {
+    font-size: 1.15rem;
+    padding: 15px 18px;
+  }
+}
+
+#resetData {
+  background-color: #e74c3c;
+}
+
+#resetData:active {
+  background-color: #c0392b;
+}

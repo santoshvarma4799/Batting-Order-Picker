@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>🏏 Cricket Singles Order</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🏏 Singles Cricket</h1>
+    <p>Add players one by one. Generate random batting order anytime!</p>
+
+    <div class="action-buttons">
+      <button id="addPlayer" class="btn-large">➕ Add Player</button>
+      <button id="generate" class="btn-primary btn-large">🎯 Generate Batting Order</button>
+      <button id="resetData" class="btn-primary btn-large">Reset</button>
+    </div>
+
+    <div class="status">
+      <p>👥 <strong><span id="playerCount">0</span> players</strong> added</p>
+    </div>
+
+    <div id="order" class="order"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
